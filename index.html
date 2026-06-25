@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DataFrog Tools – Free Online Converters & Utilities</title>
+    <meta name="description" content="Explore 90+ free online data conversion tools by DataFrog. Convert CSV, Excel, JSON, XML, SQL, financial files (MT940, QBO, QFX, QIF) and much more." />
+
+    <!-- JSON-LD: Article Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "DataFrog – The Ultimate Suite of Free Online Conversion Tools",
+        "description": "DataFrog provides a comprehensive collection of 90+ web-based utilities to convert, format, analyze, and transform your data files seamlessly in your browser.",
+        "author": {
+            "@type": "Organization",
+            "name": "DataFrog"
+        },
+        "datePublished": "2026-06-25",
+        "image": "https://datafrog.tools/favicon.ico"
+    }
+    </script>
+
+    <!-- JSON-LD: FAQPage Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [{
+            "@type": "Question",
+            "name": "Are these DataFrog tools completely free?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, every tool on DataFrog is 100% free to use with no registration, hidden fees, or usage limits."
+            }
+        }, {
+            "@type": "Question",
+            "name": "Do I need to install software to use these converters?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No installation is required. All tools run entirely in your web browser, making them accessible on Windows, Mac, Linux, and mobile devices."
+            }
+        }, {
+            "@type": "Question",
+            "name": "Are my uploaded files kept private and secure?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. DataFrog processes your files locally or deletes them from our servers immediately after conversion, ensuring complete data privacy."
+            }
+        }, {
+            "@type": "Question",
+            "name": "What file formats does DataFrog support?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DataFrog supports a wide range of formats including CSV, Excel (XLSX), JSON, XML, TXT, SQL, MT940, QBO, QFX, QIF, YAML, PDF, PPTX, and many more."
+            }
+        }, {
+            "@type": "Question",
+            "name": "Can I use these tools for large data files?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, our converters are optimized to handle large datasets efficiently, providing fast results even with thousands of rows of data."
+            }
+        }]
+    }
+    </script>
+
+    <style>
+        /* ---------- Reset & Base ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #f4f9f4;
+            color: #1e2e1e;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* ---------- Header ---------- */
+        .header {
+            text-align: center;
+            padding: 40px 20px 30px;
+            background: linear-gradient(145deg, #1e4d2b, #2d7d46);
+            border-radius: 24px;
+            margin-bottom: 40px;
+            color: white;
+            box-shadow: 0 12px 30px rgba(29, 78, 43, 0.3);
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            letter-spacing: -0.5px;
+            font-weight: 800;
+        }
+        .header h1 span {
+            color: #b4e6b4;
+        }
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-top: 8px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .frog-icon {
+            font-size: 3.5rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* ---------- Search ---------- */
+        .search-wrap {
+            max-width: 500px;
+            margin: -20px auto 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .search-wrap input {
+            width: 100%;
+            padding: 16px 24px;
+            border: none;
+            border-radius: 60px;
+            font-size: 1rem;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+            outline: 2px solid transparent;
+            transition: 0.3s;
+            background: white;
+        }
+
+        .search-wrap input:focus {
+            outline: 2px solid #2d7d46;
+            box-shadow: 0 8px 30px rgba(45, 125, 70, 0.2);
+        }
+
+        /* ---------- Grid ---------- */
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 24px;
+            margin-top: 10px;
+        }
+
+        /* ---------- Card ---------- */
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 24px 22px 22px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(45, 125, 70, 0.10);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 35px rgba(45, 125, 70, 0.12);
+            border-color: rgba(45, 125, 70, 0.25);
+        }
+
+        .card .tool-icon {
+            font-size: 2rem;
+            margin-bottom: 8px;
+        }
+
+        .card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1a3a1a;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #2d3f2d;
+            flex-grow: 1;
+            margin-bottom: 18px;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #1e4d2b;
+            color: white;
+            text-decoration: none;
+            padding: 10px 22px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-align: center;
+            transition: background 0.2s, transform 0.1s;
+            align-self: flex-start;
+            border: none;
+            cursor: pointer;
+        }
+
+        .card a:hover {
+            background: #2d7d46;
+            transform: scale(1.02);
+        }
+
+        .card a::after {
+            content: " →";
+            transition: 0.2s;
+        }
+
+        .card a:hover::after {
+            margin-left: 6px;
+        }
+
+        /* ---------- Utility ---------- */
+        .no-results {
+            text-align: center;
+            font-size: 1.2rem;
+            padding: 60px 20px;
+            color: #4a5f4a;
+            grid-column: 1 / -1;
+        }
+
+        .badge-count {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 4px 16px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-top: 12px;
+        }
+
+        /* ---------- Footer ---------- */
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px 20px;
+            color: #4a5f4a;
+            border-top: 1px solid #d0e4d0;
+            font-size: 0.9rem;
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            .header p {
+                font-size: 1rem;
+            }
+            .tool-grid {
+                grid-template-columns: 1fr;
+            }
+            .card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <span class="frog-icon">🐸</span>
+            <h1>Data<span>Frog</span> Tools</h1>
+            <p>90+ free online converters to transform, format, and analyze your data instantly — no sign-up required.</p>
+            <span class="badge-count" id="toolCount">Loading tools...</span>
+        </header>
+
+        <!-- Search -->
+        <div class="search-wrap">
+            <input type="text" id="searchInput" placeholder="🔍 Search tools (e.g., 'CSV', 'JSON', 'MT940')..." />
+        </div>
+
+        <!-- Grid -->
+        <div class="tool-grid" id="toolGrid">
+            <!-- Cards rendered by JavaScript -->
+        </div>
+
+        <footer class="footer">
+            &copy; 2026 <a href="https://datafrog.tools" style="color:#1e4d2b; text-decoration:none; font-weight:600;">DataFrog.tools</a> — All converters are free to use.
+        </footer>
+    </div>
+
+    <script>
+        // --------------------------------------------------------------
+        // 1. YOUR FULL LIST OF URLS (exactly as you provided)
+        // --------------------------------------------------------------
+        const urls = [
+            "https://datafrog.tools/about-us",
+            "https://datafrog.tools/analyze-excel",
+            "https://datafrog.tools/base64",
+            "https://datafrog.tools/case-converter",
+            "https://datafrog.tools/contact-us",
+            "https://datafrog.tools/convert-csv-to-excel",
+            "https://datafrog.tools/convert-csv-to-html",
+            "https://datafrog.tools/convert-csv-to-json",
+            "https://datafrog.tools/convert-csv-to-pdf",
+            "https://datafrog.tools/convert-csv-to-txt",
+            "https://datafrog.tools/convert-csv-to-xml",
+            "https://datafrog.tools/convert-epoch",
+            "https://datafrog.tools/convert-xlsx-to-csv",
+            "https://datafrog.tools/convert-xlsx-to-xml",
+            "https://datafrog.tools/csv-to-mt940",
+            "https://datafrog.tools/csv-to-qbo",
+            "https://datafrog.tools/csv-to-qfx",
+            "https://datafrog.tools/csv-to-qif",
+            "https://datafrog.tools/csv-to-sql",
+            "https://datafrog.tools/decode-a-url",
+            "https://datafrog.tools/excel-to-html",
+            "https://datafrog.tools/excel-to-json",
+            "https://datafrog.tools/excel-to-mt940",
+            "https://datafrog.tools/excel-to-qbo",
+            "https://datafrog.tools/excel-to-qfx",
+            "https://datafrog.tools/excel-to-qif",
+            "https://datafrog.tools/excel-to-txt",
+            "https://datafrog.tools/gourav-mishra",
+            "https://datafrog.tools/hash-generator",
+            "https://datafrog.tools/how-to-convert-excel-to-json",
+            "https://datafrog.tools/how-to-convert-json-to-csv",
+            "https://datafrog.tools/how-to-convert-json-to-pdf",
+            "https://datafrog.tools/how-to-convert-json-to-xml",
+            "https://datafrog.tools/how-to-generate-uuid",
+            "https://datafrog.tools/how-to-open-json-file-in-excel",
+            "https://datafrog.tools/html-beautifier",
+            "https://datafrog.tools/",
+            "https://datafrog.tools/json-minify-prettify",
+            "https://datafrog.tools/json-string-to-json-object",
+            "https://datafrog.tools/json-to-c-sharp",
+            "https://datafrog.tools/json-to-csv",
+            "https://datafrog.tools/json-to-dart",
+            "https://datafrog.tools/json-to-excel",
+            "https://datafrog.tools/json-to-go",
+            "https://datafrog.tools/json-to-html",
+            "https://datafrog.tools/json-to-java",
+            "https://datafrog.tools/json-to-json-schema",
+            "https://datafrog.tools/json-to-pdf",
+            "https://datafrog.tools/json-to-sql",
+            "https://datafrog.tools/json-to-ts",
+            "https://datafrog.tools/json-to-txt",
+            "https://datafrog.tools/json-to-xml",
+            "https://datafrog.tools/json-to-yaml",
+            "https://datafrog.tools/jwt-decoder",
+            "https://datafrog.tools/mt940-to-csv",
+            "https://datafrog.tools/mt940-to-excel",
+            "https://datafrog.tools/mt940-to-qbo",
+            "https://datafrog.tools/mt940-to-qfx",
+            "https://datafrog.tools/mt940-to-qif",
+            "https://datafrog.tools/mt942-to-csv",
+            "https://datafrog.tools/mt942-to-excel",
+            "https://datafrog.tools/pdf-to-powerpoint",
+            "https://datafrog.tools/pptx-to-pdf",
+            "https://datafrog.tools/privacy-policy",
+            "https://datafrog.tools/qbo-to-csv",
+            "https://datafrog.tools/qbo-to-excel",
+            "https://datafrog.tools/qbo-to-mt940",
+            "https://datafrog.tools/qbo-to-qfx",
+            "https://datafrog.tools/qbo-to-qif",
+            "https://datafrog.tools/qfx-to-csv",
+            "https://datafrog.tools/qfx-to-excel",
+            "https://datafrog.tools/qfx-to-mt940",
+            "https://datafrog.tools/qfx-to-qif",
+            "https://datafrog.tools/qif-to-csv",
+            "https://datafrog.tools/qif-to-excel",
+            "https://datafrog.tools/qif-to-mt940",
+            "https://datafrog.tools/qif-to-qbo",
+            "https://datafrog.tools/qif-to-qfx",
+            "https://datafrog.tools/query-csv-online",
+            "https://datafrog.tools/query-excel-online",
+            "https://datafrog.tools/recordset-converter",
+            "https://datafrog.tools/remove-csv-duplicates",
+            "https://datafrog.tools/remove-duplicates-in-sql",
+            "https://datafrog.tools/remove-excel-duplicates",
+            "https://datafrog.tools/saeed-ahmed",
+            "https://datafrog.tools/sitemap",
+            "https://datafrog.tools/sohail-anwar",
+            "https://datafrog.tools/sql-formatter",
+            "https://datafrog.tools/sql-to-csv",
+            "https://datafrog.tools/sql-to-excel",
+            "https://datafrog.tools/sql-to-xml",
+            "https://datafrog.tools/sqlite-viewer-online",
+            "https://datafrog.tools/terms-of-service",
+            "https://datafrog.tools/uuid-generator",
+            "https://datafrog.tools/word-counter",
+            "https://datafrog.tools/xlsx-to-pdf",
+            "https://datafrog.tools/xlsx-to-sql-converter",
+            "https://datafrog.tools/xml-formatter",
+            "https://datafrog.tools/xml-to-json",
+            "https://datafrog.tools/xml-to-xsd-generator",
+            "https://datafrog.tools/yaml-to-json"
+        ];
+
+        // --------------------------------------------------------------
+        // 2. SMART DESCRIPTION GENERATOR (30–40 words each)
+        // --------------------------------------------------------------
+        function generateDescription(slug) {
+            // Handle homepage & special pages
+            if (slug === '') return 'The central hub for all DataFrog conversion tools. Access 90+ free utilities to convert, format, and analyze your data files quickly and securely online.';
+            if (slug === 'about-us') return 'Learn about DataFrog, our mission to provide free, secure, and high-quality data conversion tools for developers, analysts, and everyday users worldwide.';
+            if (slug === 'contact-us') return 'Get in touch with the DataFrog team. We value your feedback, questions, and suggestions to help us improve our free online conversion tools.';
+            if (slug === 'privacy-policy') return 'Read the DataFrog privacy policy to understand how we handle your data. We are committed to protecting your privacy and ensuring secure file processing.';
+            if (slug === 'terms-of-service') return 'Review the DataFrog terms of service. These guidelines govern your use of our free online converters and utilities for a safe and reliable experience.';
+            if (slug === 'sitemap') return 'Explore the complete sitemap of DataFrog. An organized directory of all our conversion tools, guides, and informational pages for easy navigation.';
+            if (slug === 'gourav-mishra' || slug === 'saeed-ahmed' || slug === 'sohail-anwar')
+                return `Learn more about ${slug.replace(/-/g, ' ')} — a key contributor behind DataFrog\'s innovative data conversion tools and utilities.`;
+
+            // Split into meaningful parts
+            const parts = slug.split('-');
+            const formatKeywords = {
+                'csv': 'CSV',
+                'excel': 'Excel (XLSX)',
+                'xlsx': 'Excel (XLSX)',
+                'json': 'JSON',
+                'xml': 'XML',
+                'sql': 'SQL',
+                'txt': 'TXT',
+                'pdf': 'PDF',
+                'html': 'HTML',
+                'mt940': 'MT940 (SWIFT)',
+                'mt942': 'MT942 (SWIFT)',
+                'qbo': 'QBO (QuickBooks)',
+                'qfx': 'QFX (Web Connect)',
+                'qif': 'QIF (Quicken)',
+                'yaml': 'YAML',
+                'uuid': 'UUID',
+                'jwt': 'JWT (JSON Web Token)',
+                'base64': 'Base64',
+                'epoch': 'Epoch / Unix Timestamp',
+                'hash': 'cryptographic hash',
+                'dart': 'Dart',
+                'go': 'Go',
+                'java': 'Java',
+                'c-sharp': 'C#',
+                'ts': 'TypeScript',
+                'pptx': 'PowerPoint (PPTX)',
+                'powerpoint': 'PowerPoint',
+                'xlsx': 'Excel (XLSX)'
+            };
+
+            // Find all format names in the slug
+            const foundFormats = [];
+            for (const [key, label] of Object.entries(formatKeywords)) {
+                if (slug.includes(key)) foundFormats.push(label);
+            }
+
+            // Deduplicate and take first 2-3
+            const uniqueFormats = [...new Set(foundFormats)];
+
+            if (uniqueFormats.length >= 2) {
+                return `Effortlessly convert your ${uniqueFormats[0]} files to ${uniqueFormats[1]} format using this free DataFrog tool. Fast, secure, and browser-based — it preserves data integrity, handles large datasets, and delivers instant results for your workflow.`;
+            } else if (uniqueFormats.length === 1) {
+                if (slug.includes('to')) {
+                    const parts2 = slug.split('-to-');
+                    const from = parts2[0]?.replace(/-/g, ' ').toUpperCase() || 'files';
+                    const to = parts2[1]?.replace(/-/g, ' ').toUpperCase() || 'target';
+                    return `Instantly transform your ${from} data into ${to} with this dedicated DataFrog converter. This tool ensures precise formatting, handles complex structures, and provides a seamless online experience without any software installation.`;
+                }
+                return `Manage and convert your ${uniqueFormats[0]} files efficiently with DataFrog. This online utility offers powerful transformation capabilities, ensuring accurate output, data privacy, and a user-friendly interface for all your data processing needs.`;
+            }
+
+            // Generic fallback for "how-to" guides
+            if (slug.startsWith('how-to')) {
+                const topic = slug.replace(/^how-to-/, '').replace(/-/g, ' ');
+                return `A comprehensive step-by-step guide on how to ${topic}. Learn the easiest methods, best practices, and useful tips to accomplish your data conversion tasks quickly and accurately using DataFrog.`;
+            }
+
+            // Fallback for "query", "remove", "analyze", "format", "beautify", "decode"
+            const actionMap = {
+                'query': 'Query and filter',
+                'remove': 'Remove duplicate entries from',
+                'analyze': 'Analyze and extract insights from',
+                'format': 'Format and beautify',
+                'beautify': 'Beautify and prettify',
+                'decode': 'Decode and parse',
+                'minify': 'Minify and compress',
+                'prettify': 'Prettify and format',
+                'generator': 'Generate unique',
+                'counter': 'Count words and characters in',
+                'viewer': 'View and preview',
+                'validator': 'Validate and verify'
+            };
+
+            for (const [action, phrase] of Object.entries(actionMap)) {
+                if (slug.includes(action)) {
+                    const rest = slug.replace(action, '').replace(/-/g, ' ').trim() || 'your data';
+                    return `Quickly ${phrase} ${rest} using this free online tool from DataFrog. Designed for speed and accuracy, it delivers reliable results while keeping your information completely secure and private.`;
+                }
+            }
+
+            // Ultimate fallback
+            const title = slug.replace(/-/g, ' ');
+            return `Use the DataFrog ${title} tool to process and convert your data effortlessly. This free online utility offers a simple, secure, and fast solution to handle various file formats and data transformations directly in your browser.`;
+        }
+
+        // --------------------------------------------------------------
+        // 3. RENDER TOOLS
+        // --------------------------------------------------------------
+        function getToolName(slug) {
+            if (slug === '') return '🏠 DataFrog Hub';
+            const name = slug.replace(/-/g, ' ');
+            // Capitalize each word
+            return name.replace(/\b\w/g, l => l.toUpperCase());
+        }
+
+        function getEmoji(slug) {
+            if (slug.includes('csv')) return '📊';
+            if (slug.includes('excel') || slug.includes('xlsx')) return '📗';
+            if (slug.includes('json')) return '📦';
+            if (slug.includes('xml')) return '📋';
+            if (slug.includes('sql')) return '🗄️';
+            if (slug.includes('pdf')) return '📄';
+            if (slug.includes('mt940') || slug.includes('mt942')) return '🏦';
+            if (slug.includes('qbo')) return '💳';
+            if (slug.includes('qfx')) return '🌐';
+            if (slug.includes('qif')) return '💰';
+            if (slug.includes('yaml')) return '⚙️';
+            if (slug.includes('uuid') || slug.includes('generator')) return '🔑';
+            if (slug.includes('jwt')) return '🔐';
+            if (slug.includes('base64')) return '🔢';
+            if (slug.includes('epoch')) return '⏳';
+            if (slug.includes('hash')) return '#️⃣';
+            if (slug.includes('html')) return '🌍';
+            if (slug.includes('powerpoint') || slug.includes('pptx')) return '📽️';
+            if (slug.includes('word-counter')) return '🔤';
+            if (slug.includes('about')) return 'ℹ️';
+            if (slug.includes('contact')) return '✉️';
+            if (slug.includes('privacy') || slug.includes('terms')) return '🛡️';
+            if (slug.includes('sitemap')) return '🗺️';
+            if (slug.includes('how-to')) return '📖';
+            if (slug.includes('query')) return '🔍';
+            if (slug.includes('remove')) return '🧹';
+            if (slug.includes('analyze')) return '📈';
+            if (slug.includes('format') || slug.includes('beautify') || slug.includes('prettify')) return '✨';
+            if (slug.includes('decode')) return '🔓';
+            return '🐸';
+        }
+
+        function renderTools(filter = '') {
+            const grid = document.getElementById('toolGrid');
+            const count = document.getElementById('toolCount');
+            const searchTerm = filter.toLowerCase().trim();
+
+            let filtered = urls;
+            if (searchTerm) {
+                filtered = urls.filter(url => {
+                    const slug = url.replace('https://datafrog.tools/', '');
+                    const name = getToolName(slug).toLowerCase();
+                    return name.includes(searchTerm) || slug.includes(searchTerm);
+                });
+            }
+
+            count.textContent = `${filtered.length} tools available`;
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="no-results">🐸 No tools found matching "<strong>${filter}</strong>". Try a different keyword!</div>`;
+                return;
+            }
+
+            let html = '';
+            for (const url of filtered) {
+                const slug = url.replace('https://datafrog.tools/', '');
+                const name = getToolName(slug);
+                const description = generateDescription(slug);
+                const emoji = getEmoji(slug);
+                html += `
+                    <div class="card">
+                        <div class="tool-icon">${emoji}</div>
+                        <h3>${name}</h3>
+                        <p>${description}</p>
+                        <a href="${url}" target="_blank" rel="noopener noreferrer">Visit Tool</a>
+                    </div>
+                `;
+            }
+            grid.innerHTML = html;
+        }
+
+        // --------------------------------------------------------------
+        // 4. INIT & SEARCH
+        // --------------------------------------------------------------
+        document.addEventListener('DOMContentLoaded', function() {
+            renderTools();
+
+            const searchInput = document.getElementById('searchInput');
+            searchInput.addEventListener('input', function(e) {
+                renderTools(e.target.value);
+            });
+        });
+    </script>
+
+</body>
+</html>
